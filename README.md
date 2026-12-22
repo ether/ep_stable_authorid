@@ -29,6 +29,20 @@ The following shows the default settings:
   * `exclude` (optional, defaults to `["admin", "guest"]`): Users this plugin
     should ignore.
 
+## Session Transfer UI on the Welcome Page
+
+For users this plugin maps by username, the welcome page's session transfer
+feature (the gear button that opens the settings dialog) is hidden. That
+feature transfers the browser's author token cookie to another device, and it
+only works when that cookie is mapped to an author; for these users the author
+is looked up by username instead, so the feature could only ever report an
+error. Logging in on the other device already gives them the same author ID.
+
+Users this plugin does not map -- excluded usernames, users without a username,
+and everyone when `requireAuthentication` is false -- keep the feature as it is.
+
+This needs no configuration.
+
 ## Interaction with the ep\_guest Plugin
 
 The [ep\_guest](https://github.com/ether/ep_guest#readme) plugin "authenticates"
