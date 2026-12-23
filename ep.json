@@ -5,7 +5,8 @@
       "hooks": {
         "getAuthorId": "",
         "init_ep_stable_authorid": "",
-        "loadSettings": ""
+        "loadSettings": "",
+        "eejsBlock_indexCustomStyles": ""
       }
     }
   ]
